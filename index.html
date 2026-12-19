@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Thotanham Gazette</title>
+<meta name="claude:search" content="A match-day newspaper that tells the story of a board-game season and then teaches the rules of Adit Time, a football management board game for 2 to 6 players. Readers watch the highlights video on the front page, then read the rules section by section. Tabloid sports-page look with bold condensed headlines, navy ink and orange accents.">
+<meta property="og:title" content="The Thotanham Gazette">
+<meta property="og:description" content="Who did it in Adit Time? The match-day paper and highlights for Adit Time, a Spurs-flavoured board game.">
+<meta property="og:image" content="https://thotanham-hotspur.github.io/BL9.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbfaf7;--ink:#14203a;--mut:#4d566b;--rule:#14203a;--or:#e8862a;--red:#c8323a;--soft:#eef0f4}
+:root[data-theme=dark]{--bg:#0e1424;--ink:#eef0f4;--mut:#aeb5c6;--rule:#eef0f4;--soft:#1a2236}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Source Serif 4',Georgia,serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:18px 16px 60px}
+h1,h2,h3,.kick,.nav a,button,th{font-family:'Barlow Condensed',Arial Narrow,sans-serif}
+.mast{text-align:center;border-bottom:4px double var(--rule);padding-bottom:6px}
+.mast .name{font:400 clamp(40px,8vw,96px)/1 'UnifrakturMaguntia',serif;margin:4px 0}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:4px 0;font:600 15px 'Barlow Condensed',sans-serif}
+.nav{display:flex;gap:6px 18px;overflow-x:auto;padding:10px 0;border-bottom:1px solid var(--rule);margin-bottom:18px}
+.nav a{flex:none;color:var(--ink);font-weight:600;font-size:17px;text-decoration:none}
+.nav a:hover{color:var(--or)}
+.kick{font-weight:800;color:var(--or);font-size:18px;margin:0}
+h1{font-weight:800;font-size:clamp(40px,7vw,84px);line-height:.95;margin:4px 0 10px;text-transform:uppercase}
+.deck{font-size:21px;line-height:1.35;margin:0 0 16px;color:var(--mut)}
+.front{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px}
+@media(max-width:860px){.front{grid-template-columns:minmax(0,1fr)}}
+video{width:100%;aspect-ratio:16/9;background:#000;display:block}
+.cap{font-size:14px;color:var(--mut);margin:6px 0 0;font-style:italic}
+.parts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+button{font-weight:600;font-size:16px;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.story p{margin:0 0 12px}
+.story .byline+p::first-letter{float:left;font:800 72px/.8 'Barlow Condensed',sans-serif;margin:6px 8px 0 0;color:var(--or)}
+.byline{font:600 15px 'Barlow Condensed',sans-serif;color:var(--mut);margin:0 0 10px}
+.cols{columns:2 300px;column-gap:28px;column-rule:1px solid var(--rule)}
+.cols>*{break-inside:avoid}
+section{border-top:4px solid var(--rule);margin-top:34px;padding-top:12px}
+h2{font-weight:800;font-size:clamp(32px,5vw,48px);line-height:1;margin:0 0 6px;text-transform:uppercase}
+h3{font-weight:800;font-size:24px;line-height:1.1;margin:14px 0 6px;text-transform:uppercase}
+.lede{font-size:19px;color:var(--mut);margin:0 0 14px}
+ol,ul{padding-left:22px;margin:0 0 12px}li{margin:0 0 6px}
+p{margin:0 0 12px}
+.box{border:2px solid var(--ink);padding:12px 14px;margin:0 0 14px;background:var(--soft)}
+.box.or{border-color:var(--or)}
+.box h3{margin-top:0}
+.quote{font:italic 800 26px/1.1 'Barlow Condensed',sans-serif;color:var(--or);margin:10px 0 14px}
+table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:16px}
+th{text-align:left;font-weight:800;font-size:16px;text-transform:uppercase;border-bottom:2px solid var(--ink);padding:4px 6px}
+td{border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent);padding:5px 6px;vertical-align:top}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+figure{margin:0 0 14px}figure img{width:100%;display:block}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:6px 0 14px}
+.three .box{margin:0}
+.three b{font:800 22px 'Barlow Condensed',sans-serif;display:block;text-transform:uppercase}
+.ads{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.ad{border:1px solid var(--ink);padding:10px 12px;font-size:15px}
+.ad b{font-family:'Barlow Condensed',sans-serif;font-size:18px;text-transform:uppercase}
+.sticker{display:inline-block;background:var(--or);color:#15161a;font:800 15px 'Barlow Condensed',sans-serif;padding:2px 8px;text-transform:uppercase}
+.print-link{display:none}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--ink)}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font:600 14px 'Barlow Condensed',sans-serif;text-transform:uppercase}.stack td:empty{display:none}}
+@media print{
+  @page{margin:14mm}
+  :root{--bg:#fff;--ink:#000;--soft:#f2f2f2}
+  body{font-size:11pt}
+  .nav,.parts,video{display:none}
+  .print-link{display:block;border:2px solid #000;padding:10px;font:800 18px 'Barlow Condensed',sans-serif}
+  section{break-before:page}
+  .front{grid-template-columns:1.5fr 1fr}
+  .box,table,figure{break-inside:avoid}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<header class="mast">
+  <div class="dateline"><span>Final Day edition</span><span>Est. on a birthday</span><span>Price: one Hope</span></div>
+  <div class="name">The Thotanham Gazette</div>
+  <div class="dateline"><span>To Dare Is To Do</span><span>Sport · Hope · Very late drama</span><span>Glory Glory</span></div>
+</header>
+<nav class="nav">
+  <a href="#front">Front page</a><a href="#extras">Managers</a><a href="#box">In the box</a><a href="#setup">Setup</a><a href="#matchday">A matchday</a><a href="#form">Form tiles</a><a href="#stars">Stars</a><a href="#season">The season</a><a href="#end">End of season</a><a href="#teach">Teach it</a><a href="#example">Example</a><a href="#classifieds">Classifieds</a>
+</nav>
+
+<article id="front" class="front">
+  <div>
+    <p class="kick">Match report · Final Day</p>
+    <h1>Who did it in Adit Time?</h1>
+    <p class="deck">Six managers. One season. Two bottles on Final Day, and one point in it at the end. We're not saying who. Press play, then pick your manager.</p>
+    <video id="v" controls playsinline preload="metadata" poster="BL9.jpg" src="part0.mp4"></video>
+    <div class="parts" id="parts"></div>
+    <p class="cap">Cockerel TV highlights, 7 minutes. Spoilers, obviously. The second half starts by itself.</p>
+    <p class="print-link">Watch the highlights: thotanham-hotspur.github.io</p>
+  </div>
+  <div class="story">
+    <p class="byline">From our man in the press box, Thota Lane</p>
+    <p>Six managers walked into Thota Lane in August. One always goes for a second. One parks the bus. One is always on the phone. One you should never trust. One is mathematically still on. One has a clipboard.</p>
+    <p>By Final Day, three of them were within a point. The Golden Cockerel turned over two Form tiles and found two bottles. Spursy, both of them. Somebody had to choose which one hit everybody who was ahead.</p>
+    <p>Then the added-time board went up: plus two. Bottom of the table first, leader last. Somebody spent everything. Somebody's wall held. Somebody bottled it, very Spursily.</p>
+    <p>The season was settled by secret Ambitions and one poker face. <span class="sticker">Decided by one point</span></p>
+    <p class="quote">"Mathematically, it's always on."</p>
+  </div>
+</article>
+
+<section>
+  <h2>Your three big decisions</h2>
+  <p class="lede">A football management game for 2 to 6 managers, ages 10 and up, 35 to 40 minutes. You all manage the same lilywhite club in the same season, each in your own universe. The luck is shared.</p>
+  <div class="three">
+    <div class="box"><b>Who plays, who rests?</b>Anyone you field is tired next week. The fewest players fielded shops first.</div>
+    <div class="box"><b>Defend or chase?</b>You pick the second half knowing the score. Park the bus, or go for a second?</div>
+    <div class="box or"><b>Spend or save?</b>Hope buys Adit Time. Money buys players. Neither buys luck.</div>
+  </div>
+</section>
+
+<section id="extras">
+  <h2>Pick your manager</h2>
+  <p class="lede">Every player is one of six managers, and each has a skill. The skill is on your manager style tile. In your very first game you may leave the skills out.</p>
+  <div class="cols">
+    <table class="stack"><thead><tr><th>Manager</th><th>Style tile</th><th>Skill</th></tr></thead><tbody>
+      <tr><td><b>Ange</b></td><td>The Romantic</td><td>+1 Attack in every first half. Always goes for a second.</td></tr>
+      <tr><td><b>Conte</b></td><td>The Bus Driver</td><td>Win every Phone tie. +1 Defence in the second half if you lead at half-time.</td></tr>
+      <tr><td><b>Frank</b></td><td>The Wheeler-Dealer</td><td>+1 kitty on every Deadline Day. Shops first, shops smart.</td></tr>
+      <tr><td><b>Tudor</b></td><td>The Drill Sergeant</td><td>At every kick-off, move one tired player back to your rack. Fitness is not optional.</td></tr>
+      <tr><td><b>De Zerbi</b></td><td>The Tinkerer</td><td>Once per match, after the Form tile flips, swap one fielded player for a fresh one.</td></tr>
+      <tr><td><b>Nuno</b></td><td>The Motivator</td><td>Start with 2 Hope. Hold up to 4. Keeps the clipboard, and the faith.</td></tr>
+    </tbody></table>
+    <div class="box or"><h3>Birthday rule</h3><p>On your birthday you take the Cockerel first, pick your manager first, and <b>The Adit</b> starts on your rack instead of The Kid.</p></div>
+  </div>
+</section>
+
+<section id="box">
+  <h2>What's in the box</h2>
+  <div class="cols">
+    <figure><img src="hero.jpg" alt="The whole game set out on a table: the board in the middle and six manager mats and racks around it"><figcaption class="cap">Everything laid out for six managers.</figcaption></figure>
+    <ul>
+      <li><b>Thota Lane</b>, the 4-piece board: League table, Season track, Cup ladder and Transfer Window.</li>
+      <li><b>The Big Screen</b> (the Form Guide) and the +1 / +2 added-time board.</li>
+      <li><b>6 manager sets:</b> rack, mat, league disc, cup marker, kitty marker, ball and boot markers.</li>
+      <li><b>6 start squads</b> of 10 players.</li>
+      <li><b>30 stock players:</b> 8 Forwards, 8 Stoppers, 8 Utility Men, 6 Anthems.</li>
+      <li><b>13 Star Signings</b>, The Adit among them.</li>
+      <li>24 Form tiles, 12 fixtures, 12 Ambitions, Phones 1 to 6, 15 Hope scarves, 6 manager styles.</li>
+      <li>The Golden Cockerel, the season ball, the red Neighbours disc, the Thota Cup and the ADIT ONE ticket.</li>
+    </ul>
+    <p>Every piece lies flat or stands in a slot. Nothing snaps, slides or gets shaken.</p>
+    <h3>Your players</h3>
+    <p>Each player has two numbers: <b>Attack</b> (the ball) and <b>Defence</b> (the green shield). Players on your rack are <b>fresh</b>, and only you can see them.</p>
+    <table class="stack"><thead><tr><th>Player</th><th>Att / Def</th><th>Player</th><th>Att / Def</th></tr></thead><tbody>
+      <tr><td>The Kid</td><td class="n">1 / 0</td><td>Box-to-Box</td><td class="n">1 / 1</td></tr>
+      <tr><td>Winger</td><td class="n">2 / 0</td><td>Anchor</td><td class="n">1 / 2</td></tr>
+      <tr><td>Poacher</td><td class="n">2 / 0</td><td>Right-back</td><td class="n">0 / 2</td></tr>
+      <tr><td>Target Man</td><td class="n">3 / 0</td><td>Left-back</td><td class="n">0 / 2</td></tr>
+      <tr><td>Playmaker</td><td class="n">2 / 1</td><td>Centre-half</td><td class="n">0 / 3</td></tr>
+    </tbody></table>
+    <figure><img src="BL3.jpg" alt="A rack of player tiles, each showing an Attack and a Defence number"><figcaption class="cap">Everyone starts with the same ten.</figcaption></figure>
+  </div>
+</section>
+
+<section id="setup">
+  <h2>Setup</h2>
+  <div class="cols">
+    <ol>
+      <li>Join the board. Put the season ball on its start space: <b>space 1</b> with 2 to 4 managers, <b>space 2</b> with 5, <b>space 3</b> with 6. The season lasts 9, 8 or 7 matchdays.</li>
+      <li>Each manager takes a set. League disc on 0, cup marker on "In the hat", kitty marker on <b>2</b>. Stand your 10 players on your rack. Take <b>1 Hope</b>. <i>"It's August. Everyone has hope."</i></li>
+      <li>Shuffle the 4 Autumn and the 4 Run-in fixtures into two face-down stacks. Put the Derby and the 3 Cup fixtures by the board.</li>
+      <li>Shuffle the 24 Form tiles face down and stack them on the board.</li>
+      <li>Shuffle the 13 Stars face down. Turn 4 face up into the Transfer Window (3 with 2 or 3 managers). Slot 1 is the <b>Deadline slot</b>.</li>
+      <li>Deal 2 Ambitions to each manager. Keep 1 secret and put the other back.</li>
+      <li>Put the red Neighbours disc on 0.</li>
+      <li>Deal the six manager tiles face down (or let the birthday person pick first). Your tile is your manager and your skill.</li>
+      <li>The birthday person takes the Golden Cockerel. No birthday? The last person to watch a match takes it.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="matchday">
+  <h2>A matchday</h2>
+  <p class="lede">Six steps. After two matches you won't need this page.</p>
+  <div class="cols">
+    <h3>1. Kick-off</h3>
+    <p>Turn over this space's fixture. It shows three numbers: the <b>Wall</b> (the Attack you need to score), the <b>Threat</b> (the Defence you need to keep them out) and the <b>Neighbours</b> (their points today). Set your ball and boot to 0–0.</p>
+    <h3>2. First half</h3>
+    <ol>
+      <li>Everyone secretly picks <b>1 or 2</b> fresh players, face down.</li>
+      <li>The Cockerel holder shouts <b>"Kick-off!"</b> Everyone places them on the First Half spots and turns them up.</li>
+      <li><b>The Cockerel's call.</b> The holder flips the top <b>two</b> Form tiles, looks at everyone's players, and picks one. It counts for everyone. The other goes back under the stack. <i>Begging is allowed. Bribes are frowned upon.</i></li>
+      <li>Add your Attack and your Defence, and score it with the box below.</li>
+    </ol>
+    <div class="box or">
+      <h3>Scoring a half</h3>
+      <p><b>Did we score?</b> Attack at least the Wall: <b>1 goal</b>. Attack 2 or more over the Wall: <b>2 goals</b>.</p>
+      <p><b>Did we hold?</b> Defence at least the Threat: <b>clean sheet</b>. Short by 1 or 2: <b>they score 1</b>. Short by 3 or more: <b>they score 2</b>.</p>
+      <p>Count your goals first, then theirs. (It matters for the Spursy.) Put the chosen Form tile on the Big Screen.</p>
+    </div>
+    <p><i>With 2 managers:</i> the Cockerel holder calls the first half, the other manager calls the second.</p>
+    <h3>3. Second half</h3>
+    <p>Do it again with new players on your Second Half spots, and a new call from two new Form tiles. Now everyone knows every score, so the call can be cruel.</p>
+    <p><b>They're chasing the game:</b> if you lead at half-time, their Threat is <b>1 higher</b> in the second half. Park the bus with defenders, or go for a second: a two-goal win is worth a point more.</p>
+    <h3>4. Adit Time</h3>
+    <p>The added-time board goes up: <b>+1</b>. Lowest in the table goes first. You may spend <b>1 Hope</b> to add <b>1 fresh player</b> to your second half. Work it out again with the same Form tile. The new result counts, even if it's worse.</p>
+    <p class="quote">"Mathematically, it's still on."</p>
+    <h3>5. Full time</h3>
+    <table><thead><tr><th>League match</th><th>Points</th></tr></thead><tbody>
+      <tr><td>Win</td><td class="n">3</td></tr>
+      <tr><td>Draw</td><td class="n">1</td></tr>
+      <tr><td>Loss</td><td>0, and take 1 Hope (hold up to 3)</td></tr>
+      <tr><td>Won by 2 or more ("in style")</td><td class="n">+1</td></tr>
+      <tr><td>An Anthem played and you didn't lose</td><td class="n">+1</td></tr>
+      <tr><td>The Showboat played and you won</td><td class="n">+1</td></tr>
+    </tbody></table>
+    <p>Move your league disc, and the Neighbours disc by the fixture's number.</p>
+    <p><b>Phones.</b> Fewest players fielded today takes Phone 1, next fewest Phone 2, and so on. Adit Time players count; penalty takers don't. Ties: lower in the table first, then the Cockerel holder, then round to the left.</p>
+    <p><b>Legs.</b> Last week's tired players go back to your rack. Everyone you fielded today goes to <b>Tired</b> and misses the next match. <i>"Nobody enjoys the ice bath."</i></p>
+    <figure><img src="ST2.jpg" alt="A manager mat with first-half, second-half and Adit Time spots, score tracks, the Tired area and Hope scarves"><figcaption class="cap">Your mat: halves, Adit Time, the score, your kitty, Tired and Hope.</figcaption></figure>
+    <h3>6. Deadline Day</h3>
+    <p>Everyone adds <b>3</b> to their kitty. <b>At home, +1</b> (gate money). <b>Phone 1, +1.</b> The kitty holds 9 at most. Then, in Phone order, each manager does <b>one</b> thing:</p>
+    <ul>
+      <li><b>Sign a Star</b> from the Window. The Deadline slot costs 1 less.</li>
+      <li><b>Buy a stock player.</b></li>
+      <li><b>Training camp (3):</b> move up to 2 tired players back to your rack.</li>
+      <li><b>Save</b> your money.</li>
+    </ul>
+    <table><thead><tr><th>Stock</th><th>Att / Def</th><th>Cost</th></tr></thead><tbody>
+      <tr><td>Forward</td><td class="n">3 / 0</td><td class="n">3</td></tr>
+      <tr><td>Stopper</td><td class="n">0 / 3</td><td class="n">3</td></tr>
+      <tr><td>Utility Man</td><td class="n">2 / 2</td><td class="n">6</td></tr>
+      <tr><td>Anthem</td><td class="n">1 / 1</td><td class="n">4</td></tr>
+    </tbody></table>
+    <p>New players go straight onto your rack. Buy in the open.</p>
+    <h3>Clean up</h3>
+    <p>If nobody bought the Deadline-slot Star, put it under the stack. <i>"The paperwork was ready. The fax machine was not."</i> Slide the Stars along, refill to 4, return the Phones, move the season ball and pass the Cockerel left.</p>
+  </div>
+</section>
+
+<section id="form">
+  <h2>Form tiles: the luck everyone shares</h2>
+  <div class="cols">
+    <figure><img src="ST1.jpg" alt="The Big Screen, a board with round slots where chosen Form tiles are placed face up"><figcaption class="cap">The Big Screen. Chosen tiles stay face up, so you can count what's left.</figcaption></figure>
+    <table class="stack"><thead><tr><th>Tile</th><th>Count</th><th>This half</th><th>Keeper</th></tr></thead><tbody>
+      <tr><td>Quiet spell</td><td class="n">4</td><td>Nothing</td><td class="n">3</td></tr>
+      <tr><td>They sit deep</td><td class="n">4</td><td>Wall +1</td><td class="n">5</td></tr>
+      <tr><td>They press</td><td class="n">3</td><td>Threat +1</td><td class="n">3</td></tr>
+      <tr><td>Onslaught</td><td class="n">2</td><td>Threat +2</td><td class="n">2</td></tr>
+      <tr><td>Gap at the back</td><td class="n">3</td><td>Wall −1</td><td class="n">2</td></tr>
+      <tr><td>Their legs go</td><td class="n">3</td><td>Threat −1</td><td class="n">3</td></tr>
+      <tr><td>End to end</td><td class="n">1</td><td>Wall −1, Threat +1</td><td class="n">2</td></tr>
+      <tr><td><b>Spursy</b> (the bottle)</td><td class="n">4</td><td>Ahead after your goals: Threat +3. Two or more ahead: Threat +6.</td><td class="n">4</td></tr>
+    </tbody></table>
+    <div class="box or"><h3>The Spursy</h3><p>It only hurts if you're winning. Level or behind, it does nothing to you. If only one Form tile is left in the stack, it counts with no choice.</p><p class="quote">"It's in the DNA. No signing fixes it."</p></div>
+  </div>
+</section>
+
+<section id="stars">
+  <h2>Star Signings</h2>
+  <div class="cols">
+    <figure><img src="ST3.jpg" alt="The Transfer Window with four Star tiles: Number 9, The Rock, Super Sub and Maestro"><figcaption class="cap">The Transfer Window. Slot 1 is the Deadline slot, 1 cheaper.</figcaption></figure>
+    <table class="stack"><thead><tr><th>Star</th><th>Att / Def</th><th>Cost</th><th>Special</th></tr></thead><tbody>
+      <tr><td><b>The Number Nine</b></td><td class="n">5 / 0</td><td class="n">8</td><td><i>"He doesn't run much. He doesn't need to."</i></td></tr>
+      <tr><td><b>The Maestro</b></td><td class="n">2 / 2</td><td class="n">6</td><td>Field only 1 player and you may hold him back, then add him after the Form tile flips.</td></tr>
+      <tr><td><b>The Super Sub</b></td><td class="n">2 / 0</td><td class="n">5</td><td>Attack 4 in the second half, in Adit Time and on penalties.</td></tr>
+      <tr><td><b>The Rock</b></td><td class="n">0 / 4</td><td class="n">6</td><td>In his half, a Spursy does nothing to you.</td></tr>
+      <tr><td><b>The Showboat</b></td><td class="n">3 / 0</td><td class="n">5</td><td>Won while he played: +1 point.</td></tr>
+      <tr><td><b>The Loan Ranger</b></td><td class="n">3 / 2</td><td class="n">3</td><td>After a match he plays in, he goes back under the Star stack.</td></tr>
+      <tr><td><b>The Adit</b></td><td class="n">3 / 1</td><td class="n">7</td><td>Never tired. Never injured. Back on your rack after every match.</td></tr>
+    </tbody></table>
+    <p><i>Nobody knows when The Adit will become available. Just like the real thing.</i></p>
+  </div>
+</section>
+
+<section id="season">
+  <h2>The season</h2>
+  <div class="cols">
+    <figure><img src="ST5.jpg" alt="The season track on the board, nine numbered spaces from Opening Day to Final Day"><figcaption class="cap">The season ball moves one space each matchday.</figcaption></figure>
+    <table><thead><tr><th>Space</th><th>Matchday</th><th>Opponent</th></tr></thead><tbody>
+      <tr><td class="n">1</td><td>Opening Day, home</td><td>Autumn fixture</td></tr>
+      <tr><td class="n">2</td><td>League, away</td><td>Autumn fixture</td></tr>
+      <tr><td class="n">3</td><td>League, home</td><td>Autumn fixture</td></tr>
+      <tr><td class="n">4</td><td><b>Cup Quarter-final</b>, away</td><td>Plucky Town 3 / 3</td></tr>
+      <tr><td class="n">5</td><td><b>The Derby</b>, away</td><td>The Neighbours 4 / 3. A win scores +1 more.</td></tr>
+      <tr><td class="n">6</td><td>League, home. <b>Injury crisis</b></td><td>Run-in fixture</td></tr>
+      <tr><td class="n">7</td><td><b>Cup Semi-final</b>, home</td><td>Giantkillers FC 4 / 4</td></tr>
+      <tr><td class="n">8</td><td><b>Cup Final</b>, at the Big Arch</td><td>Billionaire's Plaything FC 5 / 4</td></tr>
+      <tr><td class="n">9</td><td><b>Final Day</b>, home</td><td>Run-in fixture</td></tr>
+    </tbody></table>
+    <p><b>Home</b> means gate money on Deadline Day. Nobody is at home for the Final.</p>
+    <table class="stack"><thead><tr><th>Autumn</th><th>W / T / N</th><th>Run-in</th><th>W / T / N</th></tr></thead><tbody>
+      <tr><td>Promoted &amp; Fearless</td><td class="n">3 / 2 / 3</td><td>FC Cold Tuesday</td><td class="n">4 / 3 / 3</td></tr>
+      <tr><td>Seaside Athletic</td><td class="n">3 / 2 / 1</td><td>Old Bogey Albion</td><td class="n">4 / 3 / 1</td></tr>
+      <tr><td>Mid-Table Wanderers</td><td class="n">3 / 3 / 1</td><td>Bus Parkers United</td><td class="n">5 / 3 / 3</td></tr>
+      <tr><td>Long Ball Rovers</td><td class="n">4 / 2 / 3</td><td>Moneybags City</td><td class="n">4 / 4 / 1</td></tr>
+    </tbody></table>
+    <p class="cap">W / T / N = Wall / Threat / Neighbours' points. The Derby and the Cup ties give the Neighbours 1.</p>
+    <h3>Injury crisis (space 6)</h3>
+    <p>At kick-off, your tired player with the highest Attack + Defence goes to the Treatment Room (you choose between ties). He's back on Final Day. The Adit is never injured. So think about who you play in the Derby.</p>
+    <h3>Cup nights</h3>
+    <p>Everyone plays the same tie.</p>
+    <ul>
+      <li><b>Still in the Cup?</b> Normal points don't apply. <b>Win:</b> climb a rung and score 2 (Quarter-final), 3 (Semi-final) or 6 (Final). <b>Lose:</b> you're out, lay your marker down and take 1 Hope.</li>
+      <li><b>Draw: penalties.</b> Pick one fresh player as your taker, face down. Reveal together. The Cockerel holder flips one Form tile and reads only its <b>keeper number</b>. Taker's Attack at least that: through, scored as a win. Lower: out, unless you spend 1 Hope on another fresh taker against the same number.</li>
+      <li><b>Already out?</b> It's a league match for you. <i>"Now we can concentrate on the league."</i></li>
+    </ul>
+    <h3>Final Day (space 9)</h3>
+    <p>Everyone takes <b>1 Hope</b> at kick-off, and the injured return. In Adit Time you may spend <b>2 Hope for 2 players</b>: the board turns to <b>+2</b>. Bottom of the table goes first, leader last. No Deadline Day.</p>
+  </div>
+</section>
+
+<section id="end">
+  <h2>End of the season</h2>
+  <div class="cols">
+    <ol>
+      <li><b>Punditry.</b> Starting with the Cockerel holder, each manager names the Ambition they think their <b>left-hand neighbour</b> holds.</li>
+      <li>Reveal Ambitions and squads, and add the bonuses.</li>
+      <li>Most points wins the season and keeps <b>The Thota Cup</b> until the next game.</li>
+      <li><b>Tie:</b> most Hope left wins. Still tied: furthest in the Cup. Still tied: share it. <i>"A replay, next birthday."</i></li>
+    </ol>
+    <table><thead><tr><th>Bonus</th><th>Points</th></tr></thead><tbody>
+      <tr><td>Above the Neighbours (beat the red disc)</td><td class="n">+2</td></tr>
+      <tr><td>Ambition met</td><td class="n">+4</td></tr>
+      <tr><td>Good punditry: you named your neighbour's Ambition</td><td class="n">+2</td></tr>
+      <tr><td>Poker face: your neighbour guessed yours wrong</td><td class="n">+1</td></tr>
+    </tbody></table>
+    <h3>Ambitions (2 of each)</h3>
+    <table><thead><tr><th>Ambition</th><th>At the end you need</th></tr></thead><tbody>
+      <tr><td><b>Silverware</b></td><td>To have reached the Cup Final</td></tr>
+      <tr><td><b>Big Spender</b></td><td>3 or more Stars in your squad</td></tr>
+      <tr><td><b>Showmen</b></td><td>20 or more Attack in your squad</td></tr>
+      <tr><td><b>Brick Wall</b></td><td>21 or more Defence in your squad</td></tr>
+      <tr><td><b>Sing Up</b></td><td>4 or more Anthem points (3 with 5 or 6 managers)</td></tr>
+      <tr><td><b>Optimist</b></td><td>2 or more Hope left</td></tr>
+    </tbody></table>
+    <p>Your squad is every player you own: rack, Tired and Treatment Room. Everyone sees what you buy, so buy a decoy now and then.</p>
+  </div>
+</section>
+
+
+
+<section id="teach">
+  <h2>Teach it in five minutes</h2>
+  <div class="cols">
+    <ol>
+      <li>"We each manage the same club in our own universe. Most points after the season wins."</li>
+      <li>"These are your players. The ball is Attack, the shield is Defence."</li>
+      <li>"This is today's opponent: their Wall and their Threat."</li>
+      <li>"Each half you field one or two players. Reach the Wall: a goal. Two over: two goals. Defence short of the Threat: they score. Short by three: they score two."</li>
+      <li>"After we reveal, the Cockerel flips two Form tiles and picks one. It hits everybody. The Big Screen shows what's gone."</li>
+      <li>"The bottle is the Spursy. It only hurts if you're winning."</li>
+      <li>"Win 3, draw 1, lose 0. Win by two: 4. Lose and you take a Hope."</li>
+      <li>"After ninety minutes, a Hope buys one more player. That's Adit Time."</li>
+      <li>"Whoever you field today is tired next week. Fewest fielded shops first."</li>
+      <li>"Cup nights: win and go through, draw means penalties. Keep one Ambition secret. Finish above the red disc."</li>
+    </ol>
+    <p>Play the first match with racks turned to face the table.</p>
+  </div>
+</section>
+
+<section id="example">
+  <h2>Worked example: the Derby</h2>
+  <div class="cols">
+    <p>Conte has 9 points and 1 Hope. Tudor holds the Cockerel. The Derby shows <b>Wall 4, Threat 3</b>. One Spursy is already on the Big Screen.</p>
+    <ol>
+      <li><b>First half.</b> Conte fields Utility Man (2/2) and Playmaker (2/1): Attack 4, Defence 3. Tudor fields only his Centre-half (0/3).</li>
+      <li><b>The Cockerel's call.</b> Tudor flips <i>Their legs go</i> (Threat −1) and <i>They sit deep</i> (Wall +1). Tudor has no Attack anyway, so he's generous: Their legs go. Conte's 4 meets the Wall. <b>1–0.</b> Tudor holds at 0–0.</li>
+      <li><b>Half-time.</b> Conte leads, so his second-half Threat is 3 + 1 = 4. Go for a second with Target Man and Anchor (4/2), or park the bus with Centre-half and Left-back (0/5)?</li>
+      <li><b>Second half.</b> He parks the bus, obviously. Tudor fields one Stopper (0/3); he wants Phone 1 for the Number Nine in the Deadline slot.</li>
+      <li><b>The Cockerel's call.</b> Tudor flips <i>Quiet spell</i> and a <i>Spursy</i>. He's level, so neither touches him. Conte is ahead. Tudor smiles and picks the Spursy. Conte's Threat is 4 + 3 = 7; his Defence 5 is short by 2. <b>1–1.</b> <i>"Sorry, mate. It's the DNA."</i></li>
+      <li><b>Adit Time.</b> The +1 board goes up. Conte spends his Hope and adds the Anchor (1/2). Defence 7 holds. <b>1–0.</b></li>
+      <li><b>Full time.</b> Conte scores 3, +1 for the Derby. Tudor draws: 1. The Neighbours get 1.</li>
+      <li><b>Phones.</b> Tudor fielded 2 and takes Phone 1. Conte fielded 5 and shops last.</li>
+      <li><b>Deadline Day.</b> Away, so +3 each. Tudor has 8 with Phone 1 and signs the Number Nine for 7.</li>
+      <li><b>Next week is the Injury crisis.</b> Conte's best tired player, the Utility Man, misses everything until Final Day. He knew that when he picked him.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="classifieds">
+  <h2>Classifieds</h2>
+  <div class="ads">
+    <div class="ad"><b>Wanted:</b> centre-half. Must enjoy ice baths. Apply to the Tired area.</div>
+    <div class="ad"><b>For sale:</b> one bus, lightly parked. Previous owner never used it. Ask for Ange.</div>
+    <div class="ad"><b>Lost:</b> a two-goal lead, Final Day, added time. If found, do not return.</div>
+    <div class="ad"><b>On this day:</b> 1961, the first Double of the twentieth century. Glory, glory.</div>
+    <div class="ad"><b>Bilbao, May 2025:</b> Europa League winners. Ask anyone. They will tell you anyway.</div>
+    <div class="ad"><b>Notice:</b> the Cockerel has stood since 1909. He has seen everything. He is still standing.</div>
+    <div class="ad"><b>Packing up:</b> squads on the outlines on the back of each mat, everything in its own slot, the ticket on top.</div>
+    <div class="ad"><b>Admit one:</b> Birthday fixture, Thota Lane, Row 1 Seat 1. <i>"It's the hope that keeps you coming back."</i></div>
+  </div>
+  <figure style="margin-top:16px"><img src="ST6.jpg" alt="The ADIT ONE ticket: Birthday fixture, Thota Lane, Row 1, Seat 1"><figcaption class="cap">Happy birthday, Adit. Come on you Spurs.</figcaption></figure>
+</section>
+</main>
+<script>
+{
+const parts = ['part0.mp4', 'part1.mp4'], labels = ['Highlights part 1', 'Highlights part 2'];
+const v = document.getElementById('v'), box = document.getElementById('parts');
+let cur = 0;
+box.innerHTML = labels.map((l, i) => `<button data-i="${i}" aria-pressed="${i === 0}">${l}</button>`).join('');
+function go(i, play) {
+  cur = i; v.src = parts[i];
+  box.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
+  if (play) v.play().catch(() => {});
+}
+box.addEventListener('click', e => { const b = e.target.closest('button'); if (b) go(+b.dataset.i, true); });
+v.addEventListener('ended', () => { if (cur < parts.length - 1) go(cur + 1, true); });
+}
+</script>
+</body>
+</html>
